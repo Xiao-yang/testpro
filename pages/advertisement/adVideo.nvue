@@ -1,0 +1,53 @@
+<template>
+	<view :style="{height: height+'px', width: '750rpx'}">
+		<video :style="{'height': height +'px', width: '750rpx'}" :autoplay="true" :src="videoData.adVideo" :poster="videoData.adImage"
+			preload="meta" :muted="false" :show-loading="true"
+			:enable-progress-gesture="false" :controls="false" :show-center-play-btn="false"
+			 :play-strategy="2">
+		</video>
+		
+		<view class="test">
+			<text style="font-size: 38rpx;color: #fff;">{{videoData.adName}}</text>
+			<text style="margin-top: 10rpx;font-size: 26rpx;line-height: 30rpx;color: #fff;">{{videoData.adInfo}}</text>
+		</view>
+		
+	</view>
+</template>
+
+<script>
+	let systemInfo = uni.getSystemInfoSync();
+	export default {
+		data() {
+			return {
+				height: systemInfo.windowHeight,
+				videoData: {
+					adId: '',
+					adName: '',
+					adImage: '',
+					adVideo: '',
+					adInfo: '',
+					adUrl: '',
+					jumpType: '',
+					jumpInfo: '',
+					jumpTypeInfo: ''
+				}
+			}
+		},
+		onLoad(options) {
+			this.videoData = JSON.parse(decodeURIComponent(options.res))
+		},
+		methods: {
+			
+		}
+	}
+</script>
+
+<style>
+	.test{
+		position: absolute;
+		left: 0;
+		bottom: 135rpx;
+		width: 750rpx;
+		padding: 30rpx 140rpx 50rpx 30rpx;
+	}
+</style>

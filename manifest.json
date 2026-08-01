@@ -1,0 +1,202 @@
+{
+    "name" : "宝乡通",
+    "appid" : "__UNI__CDC9E46",
+    "description" : "",
+    "versionName" : "2.1.99",
+    "versionCode" : 2199,
+    "transformPx" : false,
+    "sassImplementationName" : "node-sass",
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : false,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        /* 模块配置 */
+        "modules" : {
+            "Barcode" : {},
+            "Camera" : {},
+            "Bluetooth" : {},
+            "VideoPlayer" : {},
+            "Geolocation" : {},
+            "Push" : {},
+            "Share" : {}
+        },
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CALL_PHONE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.MODIFY_AUDIO_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ],
+                "abiFilters" : [ "armeabi-v7a", "arm64-v8a" ],
+                // "permissionExternalStorage" : {
+                //     "request" : "once",
+                //     "prompt" : "应用保存数据等信息，需要获取读写手机存储（系统提示为访问设备上的照片、媒体内容和文件）权限，请允许。"
+                // },
+                "minSdkVersion" : 24,
+                "targetSdkVersion" : 32
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "dSYMs" : false,
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "我们将获取系统相册读取功能，以获取二维码图片扫码添加好友与获取图片作为用户头像",
+                    "NSPhotoLibraryAddUsageDescription" : "我们将获取系统相册写入功能，以保存您的二维码",
+                    "NSCameraUsageDescription" : "我们将获取摄像头权限，用于拍摄视频封面，商品图片等",
+                    "NSMicrophoneUsageDescription" : "我们将获取麦克风权限，以作为IM聊天的语音录入",
+                    "NSLocationWhenInUseUsageDescription" : "我们将获取地理位置信息，以为您推荐可购买的产品",
+                    "NSLocationAlwaysUsageDescription" : "我们将获取地理位置信息，以作为相关批发市场的距离定位",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription" : "我们将获取地理位置信息，以作为相关批发市场的距离定位",
+                    "NSContactsUsageDescription" : "我们将获取通讯录权限，以作为搜索您的熟人供应商",
+                    "NSBluetoothPeripheralUsageDescription" : "我们将获取蓝牙权限，用于链接蓝牙打印机打印标签",
+                    "NSBluetoothAlwaysUsageDescription" : "我们将获取蓝牙权限，用于链接蓝牙打印机打印标签",
+                    "NSUserTrackingUsageDescription" : "请放心，开启权限不会获取您在其他站点的隐私信息，该权限仅用于标识设备并保障服务安全与提示浏览体验"
+                },
+                "capabilities" : {
+                    "entitlements" : {
+                        "com.apple.developer.associated-domains" : [ "applinks:erp.tevv.com.cn" ]
+                    }
+                },
+                "urlschemewhitelist" : [ "alipay", "alipays" ]
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {
+                "maps" : {},
+                "share" : {
+                    "weixin" : {
+                        "appid" : "wx925a9c455a0dc83f",
+                        "UniversalLinks" : "https://erp.tevv.com.cn/uni-universallinks/__UNI__CDC9E46/"
+                    }
+                },
+                "geolocation" : {
+                    "system" : {
+                        "__platform__" : [ "ios", "android" ]
+                    }
+                },
+                "push" : {
+                    "unipush" : {
+                        "offline" : false,
+                        "icons" : {
+                            "small" : {
+                                "ldpi" : "static/icons/logo(1).png",
+                                "mdpi" : "static/icons/logo(2).png",
+                                "hdpi" : "static/icons/logo(3).png",
+                                "xhdpi" : "static/icons/logo(4).png",
+                                "xxhdpi" : "static/icons/logo(5).png"
+                            }
+                        }
+                    }
+                },
+                "speech" : {},
+                "payment" : {},
+                "ad" : {
+                    "gdt" : {},
+                    "ks" : {},
+                    "ks-content" : {},
+                    "sigmob" : {},
+                    "hw" : {},
+                    "bd" : {},
+                    "zy" : {},
+                    "bz" : {},
+                    "fl" : {},
+                    "jl" : {}
+                }
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "unpackage/res/icons/72x72.png",
+                    "xhdpi" : "unpackage/res/icons/96x96.png",
+                    "xxhdpi" : "unpackage/res/icons/144x144.png",
+                    "xxxhdpi" : "unpackage/res/icons/192x192.png"
+                },
+                "ios" : {
+                    "appstore" : "unpackage/res/icons/1024x1024.png",
+                    "ipad" : {
+                        "app" : "unpackage/res/icons/76x76.png",
+                        "app@2x" : "unpackage/res/icons/152x152.png",
+                        "notification" : "unpackage/res/icons/20x20.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "proapp@2x" : "unpackage/res/icons/167x167.png",
+                        "settings" : "unpackage/res/icons/29x29.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "spotlight" : "unpackage/res/icons/40x40.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png"
+                    },
+                    "iphone" : {
+                        "app@2x" : "unpackage/res/icons/120x120.png",
+                        "app@3x" : "unpackage/res/icons/180x180.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "notification@3x" : "unpackage/res/icons/60x60.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "settings@3x" : "unpackage/res/icons/87x87.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png",
+                        "spotlight@3x" : "unpackage/res/icons/120x120.png"
+                    }
+                }
+            },
+            "splashscreen" : {
+                "androidStyle" : "default",
+                "android" : {
+                    "hdpi" : "D:/旧电脑文件/启动页.png",
+                    "xxhdpi" : "D:/旧电脑文件/启动页.png",
+                    "xhdpi" : "D:/旧电脑文件/启动页.png"
+                }
+            }
+        },
+        "nativePlugins" : {}
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "wx71796029d30b8635",
+        "setting" : {
+            "urlCheck" : false,
+            "minified" : true,
+            "postcss" : true,
+            "es6" : true
+        },
+        "usingComponents" : true,
+        "permission" : {},
+        /* 分包 */
+        "optimization" : {
+            "subPackages" : true
+        }
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "2",
+    "_spaceID" : "mp-7aef67c1-87a2-4386-a02f-641b51ed0ff5"
+}

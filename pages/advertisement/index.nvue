@@ -1,0 +1,274 @@
+<template>
+	<view :style="{height:height+'px', backgroundColor: '#000'}">
+		<!-- <cover-view class="top_btn top_btn1" :style="{top: topData + 'px'}">
+			<text style="color: #fff;">左</text>
+		</cover-view>
+		<cover-view class="top_btn top_btn2" :style="{top: topData + 'px'}">
+			<text style="color: #fff;">中</text>
+		</cover-view> -->
+		<!-- <cover-view class="top_btn top_btn3" :style="{top: topData + 'px'}" @click="handleGo">
+			<image src="/static/icons/camera.png" mode="" style="width: 50rpx;height: 50rpx;"></image>
+		</cover-view> -->
+		<list :style="{height:height+'px'}" :show-scrollbar="false" loadmoreoffset="1"
+			@touchstart="onTouchstart" @touchend="onTouchend" @loadmore="handleLoadmore" v-if="list.length > 0">
+			<refresh @refresh="handleRefresh" :display="loadStatus === 'loading' ? 'show' : 'hide'">
+				<view style="margin-bottom: 20rpx;" :style="{marginTop: topData + 'px'}">
+					<text style="text-align: center;font-size: 26rpx;">加载中...</text>
+				</view>
+			</refresh>
+			<cell :ref="`cellRef-${i}`" :style="{'height':height+'px'}" v-for="(item,i) in list" :key="item.vod_id"
+				@click.stop>
+				<oVideo :ref="`videoRef-${i}`" :height="height" from="/pages/video/play"
+					:current="current" :item="item" :index="i" @ended="onEnded" :isPlay="isPlay"
+					@showPinglun="showPinglun=true" v-if="Math.abs(i-current) < 10" />
+			</cell>
+		</list>
+		<view :style="{height:height+'px',width: '100vw','background-color': '#000', 'align-items': 'center', 'justify-content': 'center'}" v-else>
+			<image style="width: 100rpx;height: 100rpx;margin-bottom: 20rpx;" src="https://static.suzi.com.cn/files/e185494530b6451cbc0f4a612b9fa5bc.png" mode=""></image>
+			<text style="font-size: 32rpx;color: #fff;">精彩视频正在路上，敬请期待</text>
+		</view>
+	</view>
+</template>
+
+<script>
+	import config from '@/api/config.js'
+	let systemInfo = uni.getSystemInfoSync();
+	const dom = uni.requireNativePlugin('dom')
+	import oVideo from "./components/o-video"
+	
+	export default {
+		components: {
+			oVideo
+		},
+		data() {
+			return {
+				list: [],
+				current: 0,
+				height: systemInfo.windowHeight,
+				topData: systemInfo.statusBarHeight + 10,
+				startY: 0,
+				showPinglun: false,
+				isPlay: false,
+				loadStatus: 'loading',
+				params: {
+					desc: "yes",
+					key_word: "",
+					order_by: "id",
+					page: 1,
+					size: 10,
+					keyword: "",
+					short_type: 1,
+					short_video_id_list: []
+				},
+				timer: null,
+			}
+		},
+		onLoad(options) {
+			uni.request({
+				url: config.appUrl + 'zr/short_video_list_detail/',
+				method: 'POST',
+				data: {
+					video_id: options.id
+				},
+				timeout: 30000,
+				sslVerify: false,
+				withCredentials: false,
+				firstIpv4: false,
+				header: {
+					Token: uni.getStorageSync('auth_token')
+				},
+				success: (res) => {
+					this.list = [res.data.data]
+					this.$nextTick(() =>{
+						this.$refs[`videoRef-${this.current}`][0].play()
+						this.handleTimer()
+					})
+					this.params.page = 2
+					this.getVideoList()
+				},
+				fail: (err) => {
+					uni.$u.toast(err.data.msg || '出错了！');
+				}
+			});
+		},
+		onShow() {
+			this.isPlay = true
+		},
+		onHide() {
+			this.isPlay = false
+		},
+		onUnload(){
+			clearInterval(this.timer)
+		},
+		methods: {
+			handleGo(){
+				uni.navigateTo({
+					url: "/pages/advertisement/shortVideoList"
+				})
+			},
+			scrollTo(i, a) {
+				const el = this.$refs[`cellRef-${i}`][0]
+				dom.scrollToElement(el, {
+					animated: a == -1 ? false : true
+				})
+			},
+			onTouchstart(e) {
+				this.startY = e.changedTouches[0].screenY
+			},
+			onTouchend(e) {
+				const endY = e.changedTouches[0].screenY
+				if (endY - this.startY < -50) {
+					// 切换视频重置上一条视频播放进度
+					this.$refs[`videoRef-${this.current}`][0].seek()
+					
+					if (this.current < this.list.length - 1) this.current++
+					this.scrollTo(this.current)
+					
+					this.handleTimer()
+				} else if (endY - this.startY > 50) {
+					// 切换视频重置上一条视频播放进度
+					this.$refs[`videoRef-${this.current}`][0].seek()
+					
+					if (this.current > 0) this.current--
+					this.scrollTo(this.current)
+					
+					this.handleTimer()
+				} else if (endY - this.startY == 0) {
+
+				} else {
+					this.scrollTo(this.current)
+				}
+			},
+			onEnded() {
+				if (this.current < this.list.length - 1) {
+					this.current++
+					this.scrollTo(this.current)
+					
+					this.handleTimer()
+				}
+			},
+			getVideoList(e) {
+				this.loadStatus = 'loading'
+				if(e){
+					this.params.short_video_id_list = []
+				}else{
+					this.params.short_video_id_list = this.list.map(item => Number(item.id))
+				}
+				uni.request({
+					url: config.appUrl + 'zr/random_short_video_list/',
+					method: 'POST',
+					data: this.params,
+					timeout: 30000,
+					sslVerify: false,
+					withCredentials: false,
+					firstIpv4: false,
+					header: {
+						Token: uni.getStorageSync('auth_token')
+					},
+					success: (res) => {
+						if(e && e === 'refresh'){
+							this.current = 0
+							this.list = []
+						}
+						this.$nextTick(() =>{
+							if (this.params.page == 1) {
+								this.list = res.data.data
+							} else {
+								this.list = [...this.list, ...res.data.data]
+							}
+							if (this.list.length === 0) {
+								this.loadStatus = 'empty';
+							} else if (res.data.data.length < this.params.size) {
+								this.loadStatus = 'nomore';
+							} else if (res.count === this.list.length) {
+								this.loadStatus = 'nomore';
+							} else {
+								this.loadStatus = 'loadmore';
+							}
+							
+							// 判断是否为初始化, 初始化自动播放第一条视频
+							if(e && this.list.length > 0){
+								this.$nextTick(() =>{
+									this.$refs[`videoRef-${this.current}`][0].play()
+									this.handleTimer()
+								})
+							}
+						})
+					},
+					fail: (err) => {
+						uni.$u.toast(err.data.msg || '出错了！');
+					}
+				});
+			},
+			handleLoadmore(e){
+				if (this.loadStatus != 'loadmore') {
+					return false
+				}
+				this.loadStatus = 'loading'
+				this.params.page += 1
+				setTimeout(() => {
+					this.getVideoList()
+				}, 100);
+			},
+			handleRefresh(){
+				this.loadStatus = 'loading'
+				this.params.page = 1
+				setTimeout(() => {
+					this.getVideoList('refresh')
+				}, 100);
+			},
+			handleTimer(){
+				clearTimeout(this.timer)
+				this.timer = setTimeout(() =>{
+					this.handleCreateLog()
+				},300)
+			},
+			handleCreateLog(){
+				uni.request({
+					url: config.appUrl + 'zr/short_video_log_list_create/',
+					method: 'POST',
+					data: {
+						video_id: this.list[this.current].id
+					},
+					timeout: 15000,
+					sslVerify: false,
+					withCredentials: false,
+					firstIpv4: false,
+					header: {
+						Token: uni.getStorageSync('auth_token')
+					},
+					success: (res) => {
+						console.log('记录', res);
+					},
+					fail: (err) => {
+						console.log(err.data.msg);
+					}
+				});
+			}
+		}
+	}
+</script>
+
+<style lang="scss" scoped>
+	.tip{
+		width: 100vw !important;
+		height: 100vh !important;
+		background-color: #000;
+	}
+	.top_btn{
+		padding: 10rpx 0rpx;
+		position: fixed;
+		z-index: 9;
+	}
+	.top_btn1{
+		left: 30rpx;
+	}
+	.top_btn2{
+		left: 50%;
+		transform: translate(-50%, 0);
+	}
+	.top_btn3{
+		padding: 20rpx;
+		right: 10rpx;
+	}
+</style>

@@ -1,0 +1,139 @@
+
+{
+	"bid" : "io.dcloud.baoxiangtongapp",
+	"bver" : "1507",
+	"changed" : 
+	[
+		"Frameworks/AppAuth.framework/_CodeSignature/CodeResources",
+		"Frameworks/AppAuth.framework/AppAuth",
+		"Frameworks/DCloudUTSExtAPI.framework/_CodeSignature/CodeResources",
+		"Frameworks/DCloudUTSExtAPI.framework/DCloudUTSExtAPI",
+		"Frameworks/DCloudUTSFoundation.framework/_CodeSignature/CodeResources",
+		"Frameworks/DCloudUTSFoundation.framework/DCloudUTSFoundation",
+		"Frameworks/DCUniBase.framework/_CodeSignature/CodeResources",
+		"Frameworks/DCUniBase.framework/DCUniBase",
+		"Frameworks/GDTMobSDK.framework/_CodeSignature/CodeResources",
+		"Frameworks/GDTMobSDK.framework/GDTMobSDK",
+		"Frameworks/GoogleSignIn.framework/_CodeSignature/CodeResources",
+		"Frameworks/GoogleSignIn.framework/GoogleSignIn",
+		"Frameworks/GTMAppAuth.framework/_CodeSignature/CodeResources",
+		"Frameworks/GTMAppAuth.framework/GTMAppAuth",
+		"Frameworks/GTMSessionFetcher.framework/_CodeSignature/CodeResources",
+		"Frameworks/GTMSessionFetcher.framework/GTMSessionFetcher",
+		"Frameworks/KSAdSDK.framework/_CodeSignature/CodeResources",
+		"Frameworks/KSAdSDK.framework/KSAdSDK",
+		"Frameworks/Tquic.framework/_CodeSignature/CodeResources",
+		"Frameworks/Tquic.framework/Tquic",
+		"Frameworks/UPLiveSDKDll.framework/_CodeSignature/CodeResources",
+		"Frameworks/UPLiveSDKDll.framework/UPLiveSDKDll",
+		"embedded.mobileprovision"
+	],
+	"exec" : "HBuilder",
+	"folders" : 
+	[
+		
+		{
+			"bid" : "org.cocoapods.AppAuth",
+			"bver" : "1",
+			"exec" : "AppAuth",
+			"path" : "Frameworks/AppAuth.framework",
+			"sha1" : "ND8tP74JKYCK+NiKTnize+i4gyM=",
+			"sha2" : "Gdz+15Ri2J85z+pri6JvJRuc2RAn1xHE4UMg2TEKK7I="
+		},
+		
+		{
+			"bid" : "io.dcloud.uts.extAPI",
+			"bver" : "1",
+			"exec" : "DCloudUTSExtAPI",
+			"path" : "Frameworks/DCloudUTSExtAPI.framework",
+			"sha1" : "zbsSTcaYFISBG8xqwawoencnes0=",
+			"sha2" : "HsxBjjo/GvBCv20ljBCIJUbsgKaA6jILA9WsO65KEbM="
+		},
+		
+		{
+			"bid" : "io.dcloud.DCloudUTSFoundationUniMP",
+			"bver" : "1",
+			"exec" : "DCloudUTSFoundation",
+			"path" : "Frameworks/DCloudUTSFoundation.framework",
+			"sha1" : "J4m9P/AFOFuXrix4UgwXhS4/WfQ=",
+			"sha2" : "x0tqTa95lxDpAjxy4UHEk+N1C30uWGlorEamTL+se9Y="
+		},
+		
+		{
+			"bid" : "io.dcloud.DCUniBaseUniMP",
+			"bver" : "1",
+			"exec" : "DCUniBase",
+			"path" : "Frameworks/DCUniBase.framework",
+			"sha1" : "jM4z/5EYIwaohHwzmehBeDoDlFQ=",
+			"sha2" : "a9CbmOUqf8axP7xQY7mRh3NRAGklYmzVZKwjOWpQ5iI="
+		},
+		
+		{
+			"bid" : "com.qq.gdt.GDTMobSDK",
+			"bver" : "1",
+			"exec" : "GDTMobSDK",
+			"path" : "Frameworks/GDTMobSDK.framework",
+			"sha1" : "Z6eSFXbd1aQYNCdcpbeJZawHRBs=",
+			"sha2" : "Gm/zYWkrZLWvUAL/mKFdqnRS/D4JaJO07X2NCoWDfZA="
+		},
+		
+		{
+			"bid" : "org.cocoapods.GoogleSignIn",
+			"bver" : "1",
+			"exec" : "GoogleSignIn",
+			"path" : "Frameworks/GoogleSignIn.framework",
+			"sha1" : "Ol0QYalGrYo1N0zVIicsXCsgLm4=",
+			"sha2" : "ABZvzfeD2OBWGprzrkgQCgnbn7+7yPWQgsQyf7/kfw4="
+		},
+		
+		{
+			"bid" : "org.cocoapods.GTMAppAuth",
+			"bver" : "1",
+			"exec" : "GTMAppAuth",
+			"path" : "Frameworks/GTMAppAuth.framework",
+			"sha1" : "g0XH3aSl6KVxVQdYM3ZDhVYpOxM=",
+			"sha2" : "NVY1j4MHBM73FUdP3v/wq3D5gpDuboUc6FKXhEKc3oQ="
+		},
+		
+		{
+			"bid" : "org.cocoapods.GTMSessionFetcher",
+			"bver" : "1",
+			"exec" : "GTMSessionFetcher",
+			"path" : "Frameworks/GTMSessionFetcher.framework",
+			"sha1" : "7ywus4u1XOCnaIAGLf7wqJMNRN4=",
+			"sha2" : "z7dVrFBiMvRPsDleBp60hE/fOqLoDq50ONL2VnvhO90="
+		},
+		
+		{
+			"bid" : "org.cocoapods.KSAdSDK",
+			"bver" : "1",
+			"exec" : "KSAdSDK",
+			"path" : "Frameworks/KSAdSDK.framework",
+			"sha1" : "gPyjA6k6/No881N5T76Beml2p3Q=",
+			"sha2" : "A7y4hQAoBL92+QAJqIBnOHEjp3Bb7M6u0drDhsu0Ryo="
+		},
+		
+		{
+			"bid" : "org.tencent.net.Tquic",
+			"bver" : "95.0.4624.0",
+			"exec" : "Tquic",
+			"path" : "Frameworks/Tquic.framework",
+			"sha1" : "avhauuw3saOMZSSE4yYo+sw1Sw8=",
+			"sha2" : "uBvmwxTYlJkybAe6rA/1ZtRZhjm3zJEcxMVOL5Q27mU="
+		},
+		
+		{
+			"bid" : "upyun.UPLiveSDKDll",
+			"bver" : "1",
+			"exec" : "UPLiveSDKDll",
+			"path" : "Frameworks/UPLiveSDKDll.framework",
+			"sha1" : "9ptoKpCP6CY3FmnLi23Q+jvoi7c=",
+			"sha2" : "rFhl5jJHqlgZQGVpjM6Punk8/08j/bnaPAhh3+4Ydow="
+		}
+	],
+	"name" : "HBuilder",
+	"path" : "/",
+	"root" : "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\HbuilderXSignture/Payload/HBuilder.app",
+	"sha1" : "IIBHMLOwAabWgpU3MgosZy+gBrQ=",
+	"sha2" : "ukGd6/KmV8R9fPDTuYEv3bonOfAryuMqeqo57i9+/9M="
+}

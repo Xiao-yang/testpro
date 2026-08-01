@@ -1,0 +1,16 @@
+@mixin trangle($dir: down, $width: 8rpx, $color: #000) {
+	@if $dir == 'down' {
+		width: 0;
+		height: 0;
+		border-width: $width;
+		border-style: solid solid solid solid;
+		border-color: $color transparent transparent transparent;
+	}
+	@if $dir == 'top' {
+		width: 0;
+		height: 0;
+		border-width: $width;
+		border-style: solid solid solid solid;
+		border-color: transparent transparent $color transparent;
+	}
+}

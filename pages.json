@@ -1,0 +1,1947 @@
+{
+	"easycom": {
+		"^bc-(.*)": "@/components/comm/bc-$1.vue"
+	},
+	"pages": [{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/goods/index",
+			"style": {
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/statistics/index",
+			"style": {
+				"navigationBarTitleText": "统计",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/login/phoneLogin",
+			"style": {
+				"navigationBarTitleText": "验证码登录",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/login/userAgreement",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/goods/addGoods",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "添加商品",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/home/purchase",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "进货",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/home/addGoods",
+			"style": {
+				"navigationBarTitleText": "添加商品",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/home/sales",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "销售",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/home/inventory",
+			"style": {
+				"navigationBarTitleText": "盘点",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/orderDetail",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/purchaseRecord",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/salesRecord",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/warehouse",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/addWarehouse",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/bill",
+			"style": {
+				"navigationBarTitleText": "票据",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/warehouseDetail",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/personnel/supplierList",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/personnel/customerList",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/personnel/addSupplier",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/goods/goodsInfo",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "商品信息",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/company/addCompany",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "添加公司",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/my/info",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/personnel/addCustomer",
+			"style": {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/order/orderPay",
+			"style": {
+				"navigationBarTitleText": "付款",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/home/useTutorial",
+			"style": {
+				"navigationBarTitleText": "使用教程",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}
+	    ,{
+            "path" : "pages/statistics/salesStatistics",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "销售账单",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/statistics/merchandising",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "采购账单",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/index",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "收款认证",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/apply",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/audit",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/auditResult",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+        },
+		{
+			"path": "pages/bleConnect/bleConnect",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/sendCommand/sendCommand",
+			"style": 
+			{
+			    "navigationBarTitleText": "",
+			    "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}
+        ,{
+            "path" : "pages/personnel/supplierSelectList",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/personnel/customerSelectList",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/collectionRecord",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/index",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "上报平台",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/employee/index",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "员工列表",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/employee/addEmployee",
+            "style" :                                                                                    
+            {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/setting/customerOrder",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/setting/selectGoods",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/video",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/index",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "小程序配置",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/shopSeting",
+            "style" :                                                                                    
+            {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/categorySeting",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/addCategory",
+            "style" :                                                                                    
+            {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/relevanceGoods",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/goodsList",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/smallProgram/storeShareCode",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "店铺小程序分享码",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "components/comm/bc-scanpop",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/license",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/service/identity",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "components/comm/bc-uploadImage",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/gdLedger",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "广东监管平台",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/gdView/purchaseLedger",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "广东农药采购台账",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/gdView/salesLedger",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "广东农药销售台账",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/gdView/purchaseReturnLedger",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "广东农药采购退货台账",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/gdView/salesReturnLedger",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "广东农药销售退货台账",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/order/purchaseReturnRecord",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/order/saleReturnRecord",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/order/orderReturnDetail",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/gdView/setting",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/ledger/disable",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/login/employeeLogin",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "员工登录",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/customerService",
+            "style" :                                                                                    
+            {
+				"app-plus": {
+					"softinputMode": "adjustResize"
+				},
+                "navigationBarTitleText": "智能客服",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/personnel/customerCreditList",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "客户积分列表",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/goods/selectSupplier",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/ledger",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/statistics/finance",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/order/cloudPrint",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/package/packageList",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/package/addPackage",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/package/selectGoods",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+            "path" : "pages/advertisement/index",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+            }
+            
+        }
+        ,{
+        	"path" : "pages/bleConnect/sunmiPrint",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/statistics/goodsStatistics",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/role/roleList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/role/addRole",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/role/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/role/userList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/role/settingRole",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/role/settingUser",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "设置用户权限",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/bleConnect/sunmiPrintTsc",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "标签打印",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/setting/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/sendCommand/batchPrint",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+		{
+        	"path" : "pages/smallProgram/allRelevanceGoods",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/applet/bxtTopUpList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/applet/bxtTopUpInfoList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/law/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/law/lawDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/goods/goodsDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/order/commitOrder",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/shop/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/address/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/address/addAddress",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/activity/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/contact/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/search/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/coupon/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/coupon/couponDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/coupon/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/coupon/couponDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/apply/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/order/orderDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+		{
+			"path" : "pages/mall/order/order",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+			}
+		},
+        {
+        	"path" : "pages/mall/home/shop/search",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/apply/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/apply/applying",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/recycle/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/recycle/orderList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/orderDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/dispose/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/dispose/orderList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/packageRecycle/dispose/wasteGoodsList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/statistics/goodsList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/statistics/relevanceCustomerList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/tlPay/personageApply",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "个人认证",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/tlPay/firmApply",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "企业认证",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/tlPay/depositBank",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/tlPay/bankBranch",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/tlPay/businessScope",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/tlPay/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/goods/relevanceSpec",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+        		"enablePullDownRefresh" : false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/advertisement/streamList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/advertisement/streamDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/money/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/money/userCardDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/money/cardDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/money/cardLogList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/smallProgram/smallOrder",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/coupon/superpositionCoupon",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/money/activityCouponList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/my/money/activityCouponLogList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/smallProgram/appletApply/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/smallProgram/appletApply/apply",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/restock/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/sell/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/takeStock/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/restock/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/sell/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/allot/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/allot/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/allot/editAllot",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/notify/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/notify/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/takeStock/editStock",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/cropCircle/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/cropCircle/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/return/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/return/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/smallProgram/appletApply/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/smallProgram/appletApply/edit",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/inventory/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/activity/extend",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/activity/extendDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/employeeInfo",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/activity/discountSection/discount",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/component/cloudPrint",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/sell/orderGoods",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/wangShangPay/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/wangShangPay/applyInfo",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/service/wangShangPay/applyUpdate",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/xueTianYan/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/xueTianYan/certificate",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/xueTianYan/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/ledger/suggest/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/ledger/suggest/addSuggest",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/ledger/suggest/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/home/homeActivity/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/inventory/recordList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/ledger/gdView/InventoryLedger",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion/repost",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion/repostList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion/promoterList",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion/shareOrder",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/my/promotion/shareOrderDetail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/applet/index",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/applet/detail",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/warehouse/applet/orderGoods",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+        },
+        {
+        	"path" : "pages/mall/order/recharge",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+        	}
+		},
+		{
+			"path": "pages/service/smfPay/apply",
+			"style": {
+				"navigationBarTitleText": "收款认证",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/service/smfPay/applyInfo",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/service/smfPay/applyUpdate",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/advertisement/shortVideoList",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/advertisement/shortVideoEdit",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/advertisement/showList",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/advertisement/article",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/warehouse/offline/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/warehouse/offline/detail",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/warehouse/sell/logistics",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/warehouse/offline/logistics",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/warehouse/logistics/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/merchantCertification",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/advertisement/adImage",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/advertisement/adVideo",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		}
+    ],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarBackgroundColor": "#ffffff",
+		"navigationBarTitleText": "宝乡通",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#6cd12d",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"fontSize": "13px",
+		"list": [{
+				"pagePath": "pages/home/home",
+				"iconPath": "static/tabBar/home.png",
+				"selectedIconPath": "static/tabBar/select-home.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/goods/index",
+				"iconPath": "static/tabBar/Cat.png",
+				"selectedIconPath": "static/tabBar/select-Cat.png",
+				"text": "库存/盘点",
+				"visible": false
+			},
+			
+			{
+				"pagePath": "pages/advertisement/showList",
+				"iconPath": "static/tabBar/pd.png",
+				"selectedIconPath": "static/tabBar/select-pd.png",
+				"text": "短视频",
+				"visible": false
+			},
+			{
+				"pagePath": "pages/statistics/index",
+				"iconPath": "static/tabBar/statistics.png",
+				"selectedIconPath": "static/tabBar/select-statistics.png",
+				"text": "店销量",
+				"visible": false
+			},
+			{
+				"pagePath": "pages/my/my",
+				"iconPath": "static/tabBar/my.png",
+				"selectedIconPath": "static/tabBar/select-my.png",
+				"text": "我的"
+			}
+		]
+	},
+	"subPackages": [
+		{
+		"root": "pages-my",
+		"pages": [{
+				"path": "about/index",
+				"style": {
+					"navigationBarTitleText": "",
+				    "navigationStyle": "custom"
+				}
+			},
+			{
+				"path" : "about/aptitude",
+				"style" : 
+				{
+					"navigationBarTitleText" : "",
+					"enablePullDownRefresh" : false,
+				    "navigationStyle": "custom"
+				}
+			},
+			{
+				"path" : "about/license",
+				"style" : 
+				{
+					"navigationBarTitleText" : "",
+					"enablePullDownRefresh" : false,
+				    "navigationStyle": "custom"
+				}
+			}
+		]
+		},
+		{
+			"root": "pages_Ad",
+			"pages": [
+				{
+					"path": "AdvertisingMachine/index",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "AdvertisingMachine/application",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "AdvertisingMachine/advertisement/List",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				
+				{
+					"path": "AdvertisingMachine/stream/List",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "AdvertisingMachine/stream/AddStream",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "AdvertisingMachine/resource/List",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},{
+					"path": "AdvertisingMachine/resource/AddResource",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "AdvertisingMachine/devicePlay/List",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "AdvertisingMachine/deviceStatus/List",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "AdvertisingMachine/equipment/index",
+					"style": { 
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				}
+				
+			]
+		}
+	],
+	"uniIdRouter": {}
+}
